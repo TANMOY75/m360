@@ -67,7 +67,7 @@
         "@react-three/drei": "^9.126.7",
         "leaflet": "^1.9.4",
         "react-leaflet": "^4.2.1",
-        "emergentintegrations": "^0.1.0",
+
         "razorpay": "^2.9.7",
         "@razorpay/checkout-js": "^0.3.4",
         "dotenv": "^16.4.7",
